@@ -108,7 +108,7 @@ Full dashboard on Tableau Public — cohort retention heatmap + LTV trajectories
 
 ```bash
 # 1) Clone the repo
-git clone https://github.com/matheusadami/portfolio-project-3-cohort-ltv-analysis.git
+git clone https://github.com/matheusadamitartari/portfolio-project-3-cohort-ltv-analysis.git
 cd portfolio-project-3-cohort-ltv-analysis
 
 # 2) Download the raw dataset
