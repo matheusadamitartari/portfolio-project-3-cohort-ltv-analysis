@@ -139,13 +139,6 @@ python 02_scripts/phase4_rfm_and_early.py
 
 Statistical implementations (z-test, Cohen's h, prop test) are manual — no scipy — to keep the pipeline portable and interview-friendly.
 
----
-
-## Related work
-
-- **Portfolio Project 2:** [Customer Churn Analysis in Telecom](LINK_HERE) — exploratory churn analysis on a different dataset.
-
----
 
 ## License
 
